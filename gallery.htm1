@@ -4,55 +4,55 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>گالری تصاویر | رضا قریبی</title>
+<title>گالری تصاویر رضا قریبی</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#091522;color:white;font-family:Tahoma;line-height:2}
-header{text-align:center;padding:45px 15px;background:linear-gradient(135deg,#102b3c,#087b78);border-bottom:3px solid #d6ad55}
-h1{color:#e5bd68}
-nav{text-align:center;background:#101f2c;padding:18px}
-nav a{color:#40d6cb;text-decoration:none;margin:8px;font-size:14px}
-main{max-width:950px;margin:35px auto;padding:15px}
-section{background:#132638;border:1px solid #b99448;border-radius:16px;padding:25px;margin-bottom:20px;text-align:center}
-h2{color:#40d6cb}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
-.item{background:#0d1b29;border:1px solid #b99448;border-radius:12px;padding:20px}
-.placeholder{height:150px;display:flex;align-items:center;justify-content:center;color:#40d6cb;background:#18384a;border-radius:10px;font-size:15px}
-footer{text-align:center;padding:25px;color:#e5bd68}
+body{margin:0;background:#071b25;color:#f5f2e9;font-family:Tahoma,Arial;text-align:center}
+header{padding:25px;background:#092a35;border-bottom:2px solid #c9a64b}
+h1,h2{color:#dfbd60}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:18px 8px;background:#0b222d}
+nav a{color:#e4c66e;text-decoration:none;border:1px solid #b99a4b;padding:10px 14px;border-radius:25px}
+main{max-width:900px;margin:35px auto;padding:0 15px}
+.intro{line-height:2;color:#d5e2df}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:25px}
+.item{background:#0d303a;border:1px solid #b99a4b;border-radius:16px;padding:35px 15px;min-height:150px;display:flex;flex-direction:column;justify-content:center}
+.item h2{font-size:19px}
+.item p{color:#d5e2df;line-height:2}
+footer{padding:22px;background:#06141c;color:#bca65f;margin-top:35px}
 </style>
 </head>
 <body>
 <header>
-<h1>گالری تصاویر رضا قریبی</h1>
-<p>تصاویر و لحظات منتخب</p>
+<h1>گالری تصاویر</h1>
+<p>لحظه‌ها و خاطرات رضا قریبی</p>
 </header>
 <nav>
 <a href="index.html">صفحه اصلی</a>
 <a href="about.html">زندگی‌نامه</a>
-<a href="career.html">سوابق کاری</a>
+<a href="career.html">سوابق شغلی</a>
 <a href="gallery.html">گالری تصاویر</a>
 <a href="contact.html">تماس با من</a>
 </nav>
 <main>
-<section>
-<h2>گالری شخصی</h2>
-<p>در این بخش تصاویر شخصی و حرفه‌ای من قرار می‌گیرند.</p>
+<p class="intro">
+به گالری شخصی من خوش آمدید.
+این بخش برای نمایش تصاویر، خاطرات و لحظه‌های ماندگار در نظر گرفته شده است.
+</p>
 <div class="gallery">
 <div class="item">
-<div class="placeholder">تصویر شخصی</div>
-<p>تصاویر شخصی</p>
+<h2>تصاویر شخصی</h2>
+<p>محل قرارگیری تصاویر شخصی</p>
 </div>
 <div class="item">
-<div class="placeholder">فعالیت‌های کاری</div>
-<p>تصاویر حرفه‌ای</p>
+<h2>فعالیت‌های کاری</h2>
+<p>محل ثبت تصاویر فعالیت‌های حرفه‌ای</p>
 </div>
 <div class="item">
-<div class="placeholder">خاطرات و لحظات</div>
-<p>لحظات ماندگار</p>
+<h2>خاطرات و لحظه‌ها</h2>
+<p>محل نمایش خاطرات و لحظه‌های ماندگار</p>
 </div>
 </div>
-</section>
 </main>
-<footer>© تمامی حقوق متعلق به رضا قریبی است.</footer>
+<footer>© رضا قریبی | وب‌سایت شخصی</footer>
 </body>
 </html>
