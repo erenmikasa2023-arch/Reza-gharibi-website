@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>گالری تصاویر | رضا قریبی</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#091522;color:white;font-family:Tahoma;line-height:2}
+header{text-align:center;padding:45px 15px;background:linear-gradient(135deg,#102b3c,#087b78);border-bottom:3px solid #d6ad55}
+h1{color:#e5bd68}
+nav{text-align:center;background:#101f2c;padding:18px}
+nav a{color:#40d6cb;text-decoration:none;margin:8px;font-size:14px}
+main{max-width:950px;margin:35px auto;padding:15px}
+section{background:#132638;border:1px solid #b99448;border-radius:16px;padding:25px;margin-bottom:20px;text-align:center}
+h2{color:#40d6cb}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.item{background:#0d1b29;border:1px solid #b99448;border-radius:12px;padding:20px}
+.placeholder{height:150px;display:flex;align-items:center;justify-content:center;color:#40d6cb;background:#18384a;border-radius:10px;font-size:15px}
+footer{text-align:center;padding:25px;color:#e5bd68}
+</style>
+</head>
+<body>
+<header>
+<h1>گالری تصاویر رضا قریبی</h1>
+<p>تصاویر و لحظات منتخب</p>
+</header>
+<nav>
+<a href="index.html">صفحه اصلی</a>
+<a href="about.html">زندگی‌نامه</a>
+<a href="career.html">سوابق کاری</a>
+<a href="gallery.html">گالری تصاویر</a>
+<a href="contact.html">تماس با من</a>
+</nav>
+<main>
+<section>
+<h2>گالری شخصی</h2>
+<p>در این بخش تصاویر شخصی و حرفه‌ای من قرار می‌گیرند.</p>
+<div class="gallery">
+<div class="item">
+<div class="placeholder">تصویر شخصی</div>
+<p>تصاویر شخصی</p>
+</div>
+<div class="item">
+<div class="placeholder">فعالیت‌های کاری</div>
+<p>تصاویر حرفه‌ای</p>
+</div>
+<div class="item">
+<div class="placeholder">خاطرات و لحظات</div>
+<p>لحظات ماندگار</p>
+</div>
+</div>
+</section>
+</main>
+<footer>© تمامی حقوق متعلق به رضا قریبی است.</footer>
+</body>
+</html>
