@@ -4,50 +4,57 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>سوابق کاری رضا قریبی</title>
+<title>سوابق شغلی رضا قریبی</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#091522;color:#fff;font-family:Tahoma;line-height:2}
-header{text-align:center;padding:45px 15px;background:linear-gradient(135deg,#102b3c,#087b78);border-bottom:3px solid #d6ad55}
-h1{color:#e5bd68}
-nav{text-align:center;padding:18px;background:#101f2c}
-nav a{color:#40d6cb;text-decoration:none;margin:8px;font-size:14px}
-main{max-width:850px;margin:35px auto;padding:15px}
-section{background:#132638;border:1px solid #b99448;border-radius:16px;padding:25px;margin-bottom:20px}
-h2{color:#40d6cb}
-footer{text-align:center;padding:25px;color:#e5bd68}
+body{margin:0;background:#071b25;color:#f5f2e9;font-family:Tahoma,Arial;text-align:center}
+header{padding:25px;background:#092a35;border-bottom:2px solid #c9a64b}
+h1,h2{color:#dfbd60}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:18px 8px;background:#0b222d}
+nav a{color:#e4c66e;text-decoration:none;border:1px solid #b99a4b;padding:10px 14px;border-radius:25px}
+main{max-width:850px;margin:35px auto;padding:0 15px}
+section{background:#0d303a;border:1px solid #927b40;border-radius:18px;padding:25px;margin-bottom:22px}
+p{line-height:2.3;color:#d5e2df;text-align:justify}
+footer{padding:22px;background:#06141c;color:#bca65f;margin-top:35px}
 </style>
 </head>
 <body>
 <header>
-<h1>سوابق کاری و فعالیت‌های حرفه‌ای</h1>
-<p>رضا قریبی</p>
+<h1>سوابق شغلی</h1>
+<p>فعالیت‌ها و تجربیات حرفه‌ای رضا قریبی</p>
 </header>
 <nav>
 <a href="index.html">صفحه اصلی</a>
 <a href="about.html">زندگی‌نامه</a>
-<a href="career.html">سوابق کاری</a>
+<a href="career.html">سوابق شغلی</a>
 <a href="gallery.html">گالری تصاویر</a>
 <a href="contact.html">تماس با من</a>
 </nav>
 <main>
 <section>
 <h2>دفتر پیشخوان دولت</h2>
-<p>فعالیت در حوزه خدمات اداری و ارائه خدمات الکترونیکی و غیرحضوری به مراجعان.</p>
+<p>
+فعالیت در حوزه خدمات اداری و الکترونیکی،
+ارائه خدمات به مراجعان و پیگیری امور مربوط به
+سامانه‌های خدمات دولتی.
+</p>
 </section>
 <section>
-<h2>بازرسی و نظارت</h2>
-<p>فعالیت در حوزه بازرسی و نظارت کمیسیون نظارت و پیگیری امور مرتبط با رعایت ضوابط صنفی.</p>
-</section>
-<section>
-<h2>تجربیات حرفه‌ای</h2>
-<p>کسب تجربه در امور اداری، خدمات عمومی، پیگیری درخواست‌ها و ارتباط با مردم.</p>
+<h2>فعالیت‌های نظارتی</h2>
+<p>
+فعالیت در زمینه نظارت و امور صنفی و همکاری
+در حوزه کمیسیون نظارت، با توجه به مسئولیت‌پذیری
+و رعایت ضوابط و مقررات.
+</p>
 </section>
 <section>
 <h2>اهداف حرفه‌ای</h2>
-<p>ارتقای کیفیت خدمات، مسئولیت‌پذیری، کسب دانش و تجربه بیشتر و خدمت‌رسانی بهتر.</p>
+<p>
+توسعه مهارت‌ها، افزایش تجربه کاری و ارائه خدمات
+با کیفیت و مسئولیت‌پذیری بیشتر.
+</p>
 </section>
 </main>
-<footer>© رضا قریبی</footer>
+<footer>© رضا قریبی | وب‌سایت شخصی</footer>
 </body>
 </html>
